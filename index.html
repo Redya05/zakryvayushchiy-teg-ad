@@ -1,0 +1,408 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Закрывающий тег</title>
+    <link rel="stylesheet" href="./fonts/fonts.css" />
+    <link rel="stylesheet" href="./styles/variables.css" />
+    <link rel="stylesheet" href="./styles/globals.css" />
+    <link rel="stylesheet" href="./styles/style.css" />
+    <link rel="stylesheet" href="./styles/animations.css" />
+  </head>
+  <body class="page">
+    <header class="header block">
+      <h1 class="header__logo">&lt;/&gt;</h1>
+      <p class="header__subtitle">Закрывающий тег</p>
+    </header>
+
+    <main class="content block">
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_sepia"
+            src="https://picsum.photos/seed/closing-tag-1/700/700"
+            alt="Абстрактная фотография: первый шаг"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Начало</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Первый шаг</h2>
+          <div class="card__text">
+            <p>
+              Когда я только открыл курс, HTML и CSS казались наборами странных
+              слов. Но первый сверстанный блок сработал, и страх отступил.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_cool"
+            src="https://picsum.photos/seed/closing-tag-2/700/700"
+            alt="Абстрактная фотография: первые стили"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Удивление</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Магия CSS</h2>
+          <div class="card__text">
+            <p>
+              Flexbox и Grid открыли глаза на то, как можно управлять страницей.
+              Вместо десятков хаков — пара строк, и всё стоит на месте.
+            </p>
+            <p>
+              Самым полезным оказалось не заучивание свойств, а умение смотреть
+              в инструменты разработчика и спрашивать «почему».
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_bright"
+            src="https://picsum.photos/seed/closing-tag-3/700/700"
+            alt="Абстрактная фотография: адаптивность"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Адаптив</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Работа на любом экране</h2>
+          <div class="card__text">
+            <p>
+              Адаптивная вёрстка — это уважение к человеку по ту сторону
+              экрана. Сначала руками, потом медиазапросами, потом снова руками.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_noir"
+            src="https://picsum.photos/seed/closing-tag-4/700/700"
+            alt="Абстрактная фотография: анимации"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Движение</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">Оживил страницу</h2>
+          <div class="card__text">
+            <p>
+              Переходы и keyframes сначала пугали. Потом я понял: анимация —
+              это просто время, функция и повторение.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_warm"
+            src="https://picsum.photos/seed/closing-tag-5/700/700"
+            alt="Абстрактная фотография: JavaScript"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Код</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">JavaScript</h2>
+          <div class="card__text">
+            <p>
+              Первые функции, события и DOM-запросы. Я начал понимать, что
+              страница — это дерево, с которым можно разговаривать.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card__media">
+          <img
+            class="card__image card__image_filter_faded"
+            src="https://picsum.photos/seed/closing-tag-6/700/700"
+            alt="Абстрактная фотография: проекты"
+            width="700"
+            height="700"
+            loading="lazy"
+          />
+          <span class="card__label">Проекты</span>
+        </div>
+        <div class="card__body">
+          <h2 class="card__title">От идеи до сдачи</h2>
+          <div class="card__text">
+            <p>
+              Сначала казалось, что проекты не по силам. Но один шаг за другим
+              — и вот уже готовый сайт, который открывается в браузере.
+            </p>
+          </div>
+          <div class="card__actions">
+            <button class="card__like-button command-button" type="button">
+              <svg
+                class="like-icon"
+                viewBox="0 0 40 40"
+                xmlns="http://www.w3.org/2000/svg"
+                aria-hidden="true"
+              >
+                <g class="heart">
+                  <path
+                    class="core"
+                    d="M20 35C20 35 6 26 6 15.5C6 9.7 10.3 5 15.5 5C17.8 5 19.2 6.2 20 7.5C20.8 6.2 22.2 5 24.5 5C29.7 5 34 9.7 34 15.5C34 26 20 35 20 35Z"
+                  />
+                  <path
+                    class="main-body"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                  />
+                  <path
+                    class="contour"
+                    d="M20 35C20 35 5 25.5 5 14.5C5 8.5 9.5 4 15 4C17.5 4 19.3 5.5 20 6.8C20.7 5.5 22.5 4 25 4C30.5 4 35 8.5 35 14.5C35 25.5 20 35 20 35Z"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  />
+                </g>
+                <path class="sparks" d="M6 6L9 9L6 12L3 9Z" />
+                <path class="sparks" d="M34 6L37 9L34 12L31 9Z" />
+                <path class="sparks" d="M20 1L23 4L20 7L17 4Z" />
+              </svg>
+              <span class="button__text">Like</span>
+            </button>
+            <button
+              class="card__icon-button command-button"
+              type="button"
+              aria-label="Поставить лайк"
+            >
+              ♥
+            </button>
+          </div>
+        </div>
+      </article>
+    </main>
+
+    <footer class="footer block">
+      <p class="footer__text">
+        Курс вёрстки — это путь от первого тега до закрывающего.
+      </p>
+      <button class="command-button" type="button" id="save-button">
+        <span class="button__text">Сохранить на память</span>
+      </button>
+    </footer>
+
+    <script src="./scripts/like.js"></script>
+  </body>
+</html>
